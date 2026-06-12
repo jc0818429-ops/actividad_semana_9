@@ -1,0 +1,17 @@
+1. Qué ocurre cuando ejecutas node server.js:
+Se inicia el entorno de ejecución de Node.js para compilar tu código. Este inicializa un servidor HTTP, configura las rutas y se vincula a un puerto local para escuchar peticiones de red.
+
+2. Qué mensaje aparece en la terminal:
+Muestra un texto de confirmación con la ubicación del servicio.
+Ejemplo: "Servidor corriendo en http://localhost:3000"
+
+3. Qué sucede cuando visitas la ruta /estado:
+El cliente realiza una petición GET. El servidor procesa la solicitud y devuelve una respuesta estructurada con un código HTTP 200 OK.
+
+4. Ejemplo de respuesta esperada de /estado:
+{
+  "status": "active",
+  "uptime": 1543,
+  "database": "connected",
+  "timestamp": "2026-06-12T20:21:00Z"
+}

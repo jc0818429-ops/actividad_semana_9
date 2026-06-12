@@ -1,0 +1,14 @@
+Sistema operativo:
+Es la base de software que gestiona el hardware de la máquina. Proporciona los recursos esenciales, como la memoria, el sistema de archivos y el acceso a la red, necesarios para que Node.js pueda ejecutarse.
+
+Node.js:
+Es el entorno de ejecución que permite ejecutar código JavaScript del lado del servidor. Traduce el código de la aplicación en instrucciones que el sistema operativo subyacente puede entender y procesar.
+
+Aplicación server.js:
+Es el archivo de código fuente que contiene la lógica programada por el desarrollador. Define el comportamiento del servidor, configura las rutas como /estado y decide qué respuestas enviar a los usuarios.
+
+Puerto:
+Es el canal o dirección lógica numérica dentro del sistema operativo para canalizar el tráfico de red. Permite que las peticiones web entrantes lleguen específicamente a tu aplicación y no a otro programa.
+
+Logs:
+Son los registros de texto que la aplicación o el servidor muestran en la terminal. Sirven para rastrear eventos, auditar visitas de usuarios y diagnosticar errores internos mediante la visualización del historial de operaciones.
